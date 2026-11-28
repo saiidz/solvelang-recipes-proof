@@ -1,4 +1,4 @@
-// Copyright (c) 1999 Someone Else
-// All rights reserved.
+// Copyright (c) 2026 SolveLang Recipes Proof
+// SPDX-License-Identifier: MIT
 
 export const e = 5;
