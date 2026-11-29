@@ -20,7 +20,7 @@
     "lint-autofix": {
       "enabled": true,
       "options": {
-        "mode": "fix",
+        "mode": "check",
         "includePrefixes": [
           "src/lint/"
         ]
