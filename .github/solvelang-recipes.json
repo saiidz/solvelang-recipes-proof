@@ -16,6 +16,15 @@
           "src/imports/"
         ]
       }
+    },
+    "lint-autofix": {
+      "enabled": true,
+      "options": {
+        "mode": "check",
+        "includePrefixes": [
+          "src/lint/"
+        ]
+      }
     }
   }
 }
