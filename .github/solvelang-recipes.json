@@ -52,6 +52,14 @@
           "monorepo/"
         ]
       }
+    },
+    "dependency-secret-scanner": {
+      "enabled": true,
+      "options": {
+        "includePrefixes": [
+          "scan/"
+        ]
+      }
     }
   }
 }
