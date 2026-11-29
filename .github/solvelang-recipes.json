@@ -44,6 +44,14 @@
           }
         ]
       }
+    },
+    "matrix-monorepo-analysis": {
+      "enabled": true,
+      "options": {
+        "includePrefixes": [
+          "monorepo/"
+        ]
+      }
     }
   }
 }
