@@ -29,7 +29,7 @@
     "error-message-refactors": {
       "enabled": true,
       "options": {
-        "mode": "check",
+        "mode": "fix",
         "includePrefixes": [
           "src/errors/"
         ],
