@@ -25,6 +25,25 @@
           "src/lint/"
         ]
       }
+    },
+    "error-message-refactors": {
+      "enabled": true,
+      "options": {
+        "mode": "check",
+        "includePrefixes": [
+          "src/errors/"
+        ],
+        "messages": [
+          {
+            "from": "bad input",
+            "to": "Invalid request: the input must be a non-empty string"
+          },
+          {
+            "from": "it broke",
+            "to": "Upstream request failed: see the attached cause"
+          }
+        ]
+      }
     }
   }
 }
