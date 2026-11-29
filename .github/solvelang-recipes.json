@@ -68,6 +68,14 @@
           "review/"
         ]
       }
+    },
+    "security-review": {
+      "enabled": true,
+      "options": {
+        "includePrefixes": [
+          "security/"
+        ]
+      }
     }
   }
 }
