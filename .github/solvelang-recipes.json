@@ -60,6 +60,14 @@
           "scan/"
         ]
       }
+    },
+    "code-review": {
+      "enabled": true,
+      "options": {
+        "includePrefixes": [
+          "review/"
+        ]
+      }
     }
   }
 }
