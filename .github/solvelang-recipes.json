@@ -5,13 +5,13 @@
       "enabled": true,
       "options": {
         "header": "// Copyright (c) 2026 SolveLang Recipes Proof\n// SPDX-License-Identifier: MIT",
-        "mode": "fix"
+        "mode": "check"
       }
     },
     "import-organization": {
       "enabled": true,
       "options": {
-        "mode": "fix",
+        "mode": "check",
         "includePrefixes": [
           "src/imports/"
         ]
